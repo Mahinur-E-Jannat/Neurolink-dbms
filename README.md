@@ -39,7 +39,7 @@ The database consists of nine relational tables:
 | SensorData | Stores associated sensor observations |
 
 ### Database Schema
-
+![Neurolink ER Diagram](ER_Diagram.png)
 ![Database Schema](Schema.png)
 
 ## Technologies Used
