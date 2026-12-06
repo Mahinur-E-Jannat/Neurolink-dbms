@@ -1,7 +1,11 @@
 
 # NeuroLink DBMS – Human Memory & Emotion Mapping
 
-A MySQL-based database project designed to organize human memory records, associated life events, emotions, and related information using relational database concepts.
+# NeuroLink DBMS – Human Memory & Emotion Mapping
+
+![NeuroLink Project Cover](neurolink-cover.png)
+
+A MySQL-based relational database project for organizing and analyzing human memory records, emotions, life events, and associated data.
 
 ## Overview
 
