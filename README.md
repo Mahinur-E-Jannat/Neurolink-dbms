@@ -38,8 +38,11 @@ The database consists of nine relational tables:
 | TherapySession | Stores therapy sessions |
 | SensorData | Stores associated sensor observations |
 
+### Entity Relationship Diagram
+
+![Neurolink ER Diagram](ER_Diagram.jpg)
 ### Database Schema
-![Neurolink ER Diagram](ER_Diagram.png)
+
 ![Database Schema](Schema.png)
 
 ## Technologies Used
