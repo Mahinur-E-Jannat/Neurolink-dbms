@@ -1,6 +1,3 @@
-
-# NeuroLink DBMS – Human Memory & Emotion Mapping
-
 # NeuroLink DBMS – Human Memory & Emotion Mapping
 
 ![NeuroLink Project Cover](neurolink-cover.png)
