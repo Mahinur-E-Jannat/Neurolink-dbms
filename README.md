@@ -118,10 +118,6 @@ FROM Person;
 - Improve database validation and automation.
 - Integrate real-time sensor data collection.
 - Explore machine-learning-based emotion analysis as a separate extension.
-
-
-GitHub: https://github.com/Mahinur-E-Jannat
-
 ---
 
 Academic DBMS Project
