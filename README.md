@@ -119,9 +119,6 @@ FROM Person;
 - Integrate real-time sensor data collection.
 - Explore machine-learning-based emotion analysis as a separate extension.
 
-## Author
-
-**Mahinur E Jannat**
 
 GitHub: https://github.com/Mahinur-E-Jannat
 
